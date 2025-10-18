@@ -1,0 +1,6 @@
+
+authenticateBroadcastChannel($channel: String!, $socketId: String!){
+  \n  result: authenticateBroadcastChannel(\n    input: {channel: $channel, socketId: $socketId}\n  ) {
+    \n    token\n    data\n    __typename\n channel\n
+  }\n
+}
